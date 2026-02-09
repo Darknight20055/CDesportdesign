@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CDeSport | Administration</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">CDeSport</div>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="tournaments.html">Tournois</a>
+        <a href="profile.html">Profils</a>
+        <a href="admin.html" class="active">Administration</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn ghost" type="button">Exporter</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <span class="eyebrow">Admin Panel</span>
+          <h1>Tableau de bord CDeSport</h1>
+          <p>Gérez les tournois, utilisateurs, paiements et analytics en un seul endroit.</p>
+        </div>
+        <div class="hero-card">
+          <h3>Tournois actifs</h3>
+          <p class="mega">8</p>
+          <button class="btn primary" type="button">Créer un tournoi</button>
+        </div>
+      </section>
+
+      <section class="section grid three">
+        <article class="card">
+          <h3>Gestion des tournois</h3>
+          <p>Planifiez, éditez, assignez des récompenses et suivez les inscriptions.</p>
+          <button class="btn secondary" type="button">Ouvrir</button>
+        </article>
+        <article class="card">
+          <h3>Gestion des utilisateurs</h3>
+          <p>Suivez les performances, les statuts VIP et les infractions.</p>
+          <button class="btn secondary" type="button">Consulter</button>
+        </article>
+        <article class="card">
+          <h3>Paiements & ventes</h3>
+          <p>Transactions Stripe, billets vendus et remboursements.</p>
+          <button class="btn secondary" type="button">Analyser</button>
+        </article>
+      </section>
+
+      <section class="section split">
+        <div class="card">
+          <h3>Analytics en temps réel</h3>
+          <ul class="detail-list">
+            <li>Inscrits cette semaine : 1 240</li>
+            <li>Paiements réussis : 98%</li>
+            <li>Visiteurs actifs : 3 900</li>
+            <li>Équipes VIP : 124</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Notifications</h3>
+          <p>Diffusez des alertes push pour les prochains tournois et annonces majeures.</p>
+          <button class="btn ghost" type="button">Envoyer une notification</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Panel d'administration CDeSport • Version 1.0</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
