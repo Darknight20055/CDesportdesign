@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CDeSport | Tournois</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">CDeSport</div>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="tournaments.html" class="active">Tournois</a>
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#signup">S'inscrire</a>
+        <a href="index.html#support">Support</a>
+        <a href="profile.html">Connexion</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search">
+          <input type="search" placeholder="Rechercher un tournoi" />
+        </label>
+        <button class="btn ghost" type="button">Devenir VIP</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <span class="eyebrow">Tournois Valorant</span>
+          <h1>Valorant Phantom Cup</h1>
+          <p>Tournoi équipe • 32 équipes • Cash prize 2 000€</p>
+          <div class="cta-group">
+            <button class="btn primary" type="button">S'inscrire</button>
+            <button class="btn secondary" type="button">Télécharger le règlement</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Débute dans</h3>
+          <div class="countdown" data-countdown="2025-02-15T18:30:00"></div>
+          <p class="muted">Inscription payante • 10€ par joueur</p>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div>
+          <h2>Détails du tournoi</h2>
+          <p>
+            Format BO3, phases de groupe + élimination directe. Les matchs sont diffusés en live et
+            commentés par nos casters officiels.
+          </p>
+          <ul class="detail-list">
+            <li>Type : Équipe (5v5)</li>
+            <li>Date : 15 février • 18h30</li>
+            <li>Plateforme : Valorant</li>
+            <li>Récompenses : 2 000€ + skins exclusifs</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Streaming en direct</h3>
+          <div class="stream">
+            <p>Intégration Twitch</p>
+            <span>Live dans 2h</span>
+          </div>
+          <button class="btn ghost" type="button">Recevoir une notification</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <h2>Classement en temps réel</h2>
+          <p>Suivez les performances et statistiques clés des meilleures équipes.</p>
+        </div>
+        <div class="filters">
+          <button class="pill active" type="button">Top équipes</button>
+          <button class="pill" type="button">Top joueurs</button>
+          <button class="pill" type="button">KDA</button>
+          <button class="pill" type="button">Scores</button>
+        </div>
+        <div class="table">
+          <div class="table-row head">
+            <span>Équipe</span>
+            <span>Matchs</span>
+            <span>KDA</span>
+            <span>Points</span>
+          </div>
+          <div class="table-row">
+            <span>Team Lumen</span>
+            <span>4-0</span>
+            <span>3.1</span>
+            <span>12</span>
+          </div>
+          <div class="table-row">
+            <span>Arcadia</span>
+            <span>3-1</span>
+            <span>2.7</span>
+            <span>10</span>
+          </div>
+          <div class="table-row">
+            <span>Nova Pulse</span>
+            <span>3-1</span>
+            <span>2.4</span>
+            <span>9</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Besoin d'aide ? support@cdesport.gg</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
